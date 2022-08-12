@@ -1,0 +1,5 @@
+Welcome to the PameErcole wiki!
+Con respecto al caso del trabajo práctico, considero que que se ha cometido un delito ya que se ha divulgado información personal sin consentimiento. 
+La ley que no se ha respetado o se ha violado es la Ley Nº 25326, Ley de Protección de Datos Personales, la cual se caracteriza por definir principios generales relativos a la protección de datos (en el caso práctico, se publicó en la página web datos personales de los dueños de las mascotas, como número de teléfono, domicilio). Considero también que en este caso se produce violación a la privacidad.
+Para poder hacer alguna denuncia con respecto a lo sucedido en el caso práctico, el damnificado puede dirigirse a la Oficina Especializada en Ciberdelitos del Ministerio Público Fiscal ya que la misma se encarga de la delincuencia informática.
+Personalmente, pienso que los responsables son el dueño de la veterinaria ya que nunca aclaró la información a publicar y el programador web por no consultar con anterioridad si esos datos personales estaban autorizados para ser publicados. 
